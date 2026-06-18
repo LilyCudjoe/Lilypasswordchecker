@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>ShieldCheck - Professional Password Security</title>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+    
+    <script src="tailwind.config.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="script.js" defer></script>
+</head>
+<body class="min-h-screen flex flex-col font-body-md text-on-surface selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+
+    <header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-container-margin h-16 bg-surface shadow-sm transition-opacity hover:opacity-80">
+        <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary font-headline-md text-headline-md" data-icon="security">security</span>
+            <h1 class="font-headline-md text-headline-md font-bold text-primary">ShieldCheck</h1>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-24 pb-32 px-container-margin flex flex-col items-center">
+        <div class="w-full max-w-[480px] space-y-lg">
+            <div class="text-center space-y-sm">
+                <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Check Strength</h2>
+                <p class="text-on-surface-variant font-body-md text-body-md">Ensure your credentials are resilient against modern cyber threats.</p>
+            </div>
+            
+            <div class="bg-white rounded-xl p-md shadow-[0px_4px_12px_rgba(15,23,42,0.05)] border border-slate-100 space-y-md">
+                <div class="relative">
+                    <label class="block font-label-md text-label-md text-outline mb-base px-base" for="password-input">Password</label>
+                    <div class="relative flex items-center">
+                        <input class="w-full h-14 bg-surface-container-low border-slate-200 border-2 rounded-xl px-md pr-14 font-mono-code text-mono-code focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-outline-variant" id="password-input" placeholder="Type a secure password..." type="password">
+                        <button class="absolute right-4 text-outline hover:text-primary transition-colors cursor-pointer p-1" id="toggle-visibility">
+                            <span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="space-y-sm pt-base">
+                    <div class="flex justify-between items-center mb-xs px-base">
+                        <span class="font-label-md text-label-md text-secondary font-bold" id="strength-label">Medium</span>
+                        <span class="font-label-sm text-label-sm text-outline-variant" id="strength-percentage">75%</span>
+                    </div>
+                    <div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden flex gap-1">
+                        <div class="h-full strength-transition bg-secondary w-1/4" id="bar-1"></div>
+                        <div class="h-full strength-transition bg-secondary w-1/4" id="bar-2"></div>
+                        <div class="h-full strength-transition bg-secondary w-1/4" id="bar-3"></div>
+                        <div class="h-full strength-transition bg-surface-variant w-1/4" id="bar-4"></div>
+                    </div>
+                </div>
+                
+                <div class="pt-md border-t border-slate-50 space-y-md">
+                    <h3 class="font-label-md text-label-md text-primary px-base">Security Requirements</h3>
+                    <ul class="space-y-sm">
+                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-length">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-sm text-label-sm">&nbsp;8 characters, 10 characters and 16 characters</span>
+                        </li>
+                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-number">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-sm text-label-sm">Includes alphabets</span>
+                        </li>
+                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-special">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                            <span class="font-label-sm text-label-sm">Includes a symbol</span>
+                        </li>
+                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-case"></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="bg-primary-container p-md rounded-xl shadow-lg flex items-start gap-4">
+                <div class="bg-secondary-container p-2 rounded-lg">
+                    <span class="material-symbols-outlined text-white" data-icon="verified_user">verified_user</span>
+                </div>
+                <div class="space-y-xs">
+                    <p class="text-white font-label-md text-label-md">Security Tip</p>
+                    <p class="text-on-primary-container font-label-sm text-label-sm">Avoid using common words or personal dates. A phrase is often stronger than a complex word.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="w-full flex flex-col items-center gap-2 py-8 mt-auto px-container-margin pb-24">
+        <div class="flex gap-4"></div>
+    </footer>
+
+</body>
+</html>
