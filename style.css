@@ -10,4 +10,5 @@
 
 body {
     background-color: #f7f9fb;
+    min-height: max(884px, 100dvh);
 }

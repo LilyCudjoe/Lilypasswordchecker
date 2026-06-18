@@ -1,112 +1,116 @@
 <!DOCTYPE html>
 <html class="light" lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>ShieldCheck - Professional Password Security</title>
     
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     
-    <script>
+    <link href="https://fonts.googleapis.com/css2?family=Dm+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
         tailwind.config = {
-            darkMode: "class",
+            darkMode: "class", 
             theme: {
                 extend: {
-                    "colors": {
-                        "on-secondary-fixed-variant": "#004395",
-                        "on-error-container": "#93000a",
-                        "secondary-fixed": "#d8e2ff",
-                        "secondary-fixed-dim": "#adc6ff",
-                        "error-container": "#ffdad6",
-                        "surface-container": "#eceef0",
-                        "tertiary": "#000000",
-                        "secondary-container": "#2170e4",
-                        "on-tertiary": "#ffffff",
-                        "surface-container-high": "#e6e8ea",
-                        "tertiary-container": "#271901",
-                        "on-error": "#ffffff",
-                        "surface-container-lowest": "#ffffff",
-                        "surface-tint": "#565e74",
-                        "primary-fixed": "#dae2fd",
-                        "surface-container-highest": "#e0e3e5",
-                        "outline-variant": "#c6c6cd",
-                        "surface-variant": "#e0e3e5",
-                        "on-tertiary-fixed": "#271901",
-                        "on-secondary-container": "#fefcff",
-                        "surface-dim": "#d8dadc",
-                        "inverse-primary": "#bec6e0",
-                        "on-surface": "#191c1e",
-                        "surface-bright": "#f7f9fb",
-                        "error": "#ba1a1a",
-                        "on-secondary-fixed": "#001a42",
-                        "tertiary-fixed-dim": "#dec29a",
-                        "on-secondary": "#ffffff",
-                        "secondary": "#0058be",
-                        "inverse-on-surface": "#eff1f3",
-                        "on-tertiary-fixed-variant": "#574425",
-                        "on-primary": "#ffffff",
-                        "primary-container": "#131b2e",
-                        "outline": "#76777d",
-                        "primary-fixed-dim": "#bec6e0",
-                        "surface": "#f7f9fb",
-                        "on-primary-container": "#7c839b",
-                        "tertiary-fixed": "#fcdeb5",
-                        "inverse-surface": "#2d3133",
-                        "on-background": "#191c1e",
-                        "surface-container-low": "#f2f4f6",
-                        "on-primary-fixed-variant": "#3f465c",
-                        "on-primary-fixed": "#131b2e",
-                        "background": "#f7f9fb",
-                        "primary": "#000000",
-                        "on-surface-variant": "#45464d",
-                        "on-tertiary-container": "#98805d"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                    "spacing": {
-                        "md": "16px",
-                        "xs": "4px",
-                        "gutter": "16px",
-                        "container-margin": "20px",
-                        "sm": "8px",
-                        "lg": "24px",
-                        "base": "4px",
-                        "xl": "32px"
-            },
-                    "fontFamily": {
-                        "label-sm": ["Inter"],
-                        "mono-code": ["Geist"],
-                        "body-lg": ["Inter"],
-                        "headline-lg": ["Inter"],
-                        "body-md": ["Inter"],
-                        "label-md": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "headline-lg-mobile": ["Inter"]
-                    },
-                    "fontSize": {
-                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
-                        "mono-code": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                        "headline-lg": ["30px", {"lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
-                        "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
-                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    colors: {
+                        "on-secondary-fixed-variant": "#4a3068", 
+                        "on-error-container": "#9b1c1c", 
+                        "secondary-fixed": "#eedcff", 
+                        "secondary-fixed-dim": "#c8a8e8", 
+                        "error-container": "#ffe8e8", 
+                        "surface-container": "#f8eef8", 
+                        tertiary: "#0096cc", 
+                        "secondary-container": "#eedcff", 
+                        "on-tertiary": "#ffffff", 
+                        "surface-container-high": "#f2e8f2", 
+                        "tertiary-container": "#40c0ee", 
+                        "on-error": "#ffffff", 
+                        "surface-container-lowest": "#ffffff", 
+                        "surface-tint": "#e040a0", 
+                        "primary-fixed": "#ffd6ee", 
+                        "surface-container-highest": "#ece2ec", 
+                        "outline-variant": "#dcc8e0", 
+                        "surface-variant": "#f2e8f2", 
+                        "on-tertiary-fixed": "#001a33", 
+                        "on-secondary-container": "#2e2040", 
+                        "surface-dim": "#e0d6e0", 
+                        "inverse-primary": "#f0a0cc", 
+                        "on-surface": "#2e1a28", 
+                        "surface-bright": "#fef7ff", 
+                        error: "#e53e3e", 
+                        "on-secondary-fixed": "#1a1030", 
+                        "tertiary-fixed-dim": "#80d0f0", 
+                        "on-secondary": "#ffffff", 
+                        secondary: "#7c52aa", 
+                        "inverse-on-surface": "#fef7ff", 
+                        "on-tertiary-fixed-variant": "#005580", 
+                        "on-primary": "#ffffff", 
+                        "primary-container": "#f080c0", 
+                        outline: "#907898", 
+                        "primary-fixed-dim": "#f0a0cc", 
+                        surface: "#fef7ff", 
+                        "on-primary-container": "#2e1a28", 
+                        "tertiary-fixed": "#c8eaff", 
+                        "inverse-surface": "#2e1a28", 
+                        "on-background": "#2e1a28", 
+                        "surface-container-low": "#fbf2fb", 
+                        "on-primary-fixed-variant": "#a02070", 
+                        "on-primary-fixed": "#3d0028", 
+                        background: "#fef7ff", 
+                        primary: "#e040a0", 
+                        "on-surface-variant": "#604868", 
+                        "on-tertiary-container": "#00334d"
+                    }, 
+                    borderRadius: {
+                        DEFAULT: "1rem", 
+                        lg: "2rem", 
+                        xl: "3rem", 
+                        full: "9999px"
+                    }, 
+                    spacing: {
+                        md: "16px", 
+                        xs: "4px", 
+                        gutter: "16px", 
+                        "container-margin": "20px", 
+                        sm: "8px", 
+                        lg: "24px", 
+                        base: "4px", 
+                        xl: "32px"
+                    }, 
+                    fontFamily: {
+                        "label-sm": ["Inter"], 
+                        "mono-code": ["Geist"], 
+                        "body-lg": ["Inter"], 
+                        "headline-lg": ["Inter"], 
+                        "body-md": ["Inter"], 
+                        "label-md": ["Inter"], 
+                        "headline-md": ["Inter"], 
+                        "headline-lg-mobile": ["Inter"], 
+                        headline: ["Dm Sans"], 
+                        display: ["Dm Sans"], 
+                        body: ["Dm Sans"], 
+                        label: ["Dm Sans"]
+                    }, 
+                    fontSize: {
+                        "label-sm": ["12px", {lineHeight: "16px", fontWeight: "500"}], 
+                        "mono-code": ["16px", {lineHeight: "24px", fontWeight: "400"}], 
+                        "body-lg": ["18px", {lineHeight: "28px", fontWeight: "400"}], 
+                        "headline-lg": ["30px", {lineHeight: "36px", letterSpacing: "-0.02em", fontWeight: "700"}], 
+                        "body-md": ["16px", {lineHeight: "24px", fontWeight: "400"}], 
+                        "label-md": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "600"}], 
+                        "headline-md": ["20px", {lineHeight: "28px", fontWeight: "600"}], 
+                        "headline-lg-mobile": ["24px", {lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "700"}]
                     }
-                },
-            },
+                }
+            }
         };
     </script>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css"/>
     
     <script src="script.js" defer></script>
 </head>
@@ -121,6 +125,7 @@
 
     <main class="flex-grow pt-24 pb-32 px-container-margin flex flex-col items-center">
         <div class="w-full max-w-[480px] space-y-lg">
+            
             <div class="text-center space-y-sm">
                 <h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">Check Strength</h2>
                 <p class="text-on-surface-variant font-body-md text-body-md">Ensure your credentials are resilient against modern cyber threats.</p>
@@ -130,7 +135,7 @@
                 <div class="relative">
                     <label class="block font-label-md text-label-md text-outline mb-base px-base" for="password-input">Password</label>
                     <div class="relative flex items-center">
-                        <input class="w-full h-14 bg-surface-container-low border-slate-200 border-2 rounded-xl px-md pr-14 font-mono-code text-mono-code focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-outline-variant" id="password-input" placeholder="Type a secure password..." type="password">
+                        <input class="w-full h-14 bg-surface-container-low border-slate-200 border-2 rounded-xl px-md pr-14 font-mono-code text-mono-code focus:outline-none focus:border-secondary focus:ring-4 focus:ring-secondary/10 transition-all placeholder:text-outline-variant" id="password-input" placeholder="Type a secure password..." type="password"/>
                         <button class="absolute right-4 text-outline hover:text-primary transition-colors cursor-pointer p-1" id="toggle-visibility">
                             <span class="material-symbols-outlined" data-icon="visibility">visibility</span>
                         </button>
@@ -153,32 +158,26 @@
                 <div class="pt-md border-t border-slate-50 space-y-md">
                     <h3 class="font-label-md text-label-md text-primary px-base">Security Requirements</h3>
                     <ul class="space-y-sm">
-                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-length">
-                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
-                            <span class="font-label-sm text-label-sm">&nbsp;8 characters, 10 characters and 16 characters</span>
+                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-length">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-on-surface-variant" data-icon="circle" style='font-variation-settings: "FILL" 0;'>circle</span>
+                            <span class="font-label-sm text-label-sm"> 8 characters, 10 characters and 16 characters</span>
                         </li>
-                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-number">
-                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-number">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-on-surface-variant" data-icon="circle" style='font-variation-settings: "FILL" 0;'>circle</span>
                             <span class="font-label-sm text-label-sm">Includes alphabets</span>
                         </li>
-                        <li class="flex items-center gap-3 px-base transition-colors text-primary" id="req-special">
-                            <span class="material-symbols-outlined text-[20px] transition-all text-secondary" data-icon="circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-special">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-on-surface-variant" data-icon="circle" style='font-variation-settings: "FILL" 0;'>circle</span>
                             <span class="font-label-sm text-label-sm">Includes a symbol</span>
                         </li>
-                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-case"></li>
+                        <li class="flex items-center gap-3 px-base transition-colors text-on-surface-variant" id="req-case">
+                            <span class="material-symbols-outlined text-[20px] transition-all text-on-surface-variant" data-icon="circle" style='font-variation-settings: "FILL" 0;'>circle</span>
+                            <span class="font-label-sm text-label-sm">Includes both uppercase and lowercase letters</span>
+                        </li>
                     </ul>
                 </div>
             </div>
             
-            <div class="bg-primary-container p-md rounded-xl shadow-lg flex items-start gap-4">
-                <div class="bg-secondary-container p-2 rounded-lg">
-                    <span class="material-symbols-outlined text-white" data-icon="verified_user">verified_user</span>
-                </div>
-                <div class="space-y-xs">
-                    <p class="text-white font-label-md text-label-md">Security Tip</p>
-                    <p class="text-on-primary-container font-label-sm text-label-sm">Avoid using common words or personal dates. A phrase is often stronger than a complex word.</p>
-                </div>
-            </div>
         </div>
     </main>
 

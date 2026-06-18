@@ -65,7 +65,7 @@ function updateStrengthUI(score, length) {
         strengthLabel.className = 'font-label-md text-label-md text-outline';
         strengthPercentage.textContent = '0%';
         bars.forEach(bar => {
-            if(bar) bar.className = 'h-full strength-transition bg-surface-variant w-1/4';
+            if (bar) bar.className = 'h-full strength-transition bg-surface-variant w-1/4';
         });
         return;
     }
